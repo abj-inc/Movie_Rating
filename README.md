@@ -21,5 +21,3 @@ o	Identifying active reviewers and viewing full movie/director/genre/rating deta
 How to Run
 Run Movie_Rating.sql in an Oracle Database environment using SQLcl, SQL*Plus, Oracle SQL Developer, or SQL Worksheet:
 @Movie_Rating.sql
-
-Note: The script drops and recreates the RATING, MOVIE_GENRE, USERS, GENRE, MOVIE, and DIRECTOR tables in your current schema—run it in a dedicated development or practice schema rather than production.
